@@ -1,8 +1,8 @@
 [
   {
     "run": 1,
-    "start": "2026-12-15T00:05:09.968",
-    "duration_s": 0.092,
+    "start": "2026-12-15T01:54:20.685",
+    "duration_s": 0.047,
     "timeout_s": 5,
     "timed_out": false,
     "exit_code": 0,
@@ -10,8 +10,8 @@
   },
   {
     "run": 2,
-    "start": "2026-12-15T00:05:10.103",
-    "duration_s": 0.063,
+    "start": "2026-12-15T01:54:20.746",
+    "duration_s": 0.031,
     "timeout_s": 5,
     "timed_out": false,
     "exit_code": 0,
@@ -19,8 +19,8 @@
   },
   {
     "run": 3,
-    "start": "2026-12-15T00:05:10.199",
-    "duration_s": 0.06,
+    "start": "2026-12-15T01:54:20.804",
+    "duration_s": 0.032,
     "timeout_s": 5,
     "timed_out": false,
     "exit_code": 0,
@@ -28,8 +28,8 @@
   },
   {
     "run": 4,
-    "start": "2026-12-15T00:05:10.287",
-    "duration_s": 0.056,
+    "start": "2026-12-15T01:54:20.860",
+    "duration_s": 0.036,
     "timeout_s": 5,
     "timed_out": false,
     "exit_code": 0,
@@ -37,8 +37,8 @@
   },
   {
     "run": 5,
-    "start": "2026-12-15T00:05:10.372",
-    "duration_s": 0.06,
+    "start": "2026-12-15T01:54:20.928",
+    "duration_s": 0.035,
     "timeout_s": 5,
     "timed_out": false,
     "exit_code": 0,

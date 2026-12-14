@@ -1,0 +1,6 @@
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-hpxk6bto\main.py", line 2, in <module>
+    dong_2 = list(map(int, input().split()))
+                           ~~~~~^^
+EOFError: EOF when reading a line
