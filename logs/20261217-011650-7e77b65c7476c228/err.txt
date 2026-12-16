@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-111onv68\main.py", line 4, in <module>
+    for i, j in range(len(nums)):
+        ^^^^
+TypeError: cannot unpack non-iterable int object
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-qvkepogu\main.py", line 4, in <module>
+    for i, j in range(len(nums)):
+        ^^^^
+TypeError: cannot unpack non-iterable int object
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-azzz0wl7\main.py", line 4, in <module>
+    for i, j in range(len(nums)):
+        ^^^^
+TypeError: cannot unpack non-iterable int object
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-o1hj9e_s\main.py", line 4, in <module>
+    for i, j in range(len(nums)):
+        ^^^^
+TypeError: cannot unpack non-iterable int object
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-_geteile\main.py", line 4, in <module>
+    for i, j in range(len(nums)):
+        ^^^^
+TypeError: cannot unpack non-iterable int object

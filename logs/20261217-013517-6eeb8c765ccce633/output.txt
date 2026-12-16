@@ -1,0 +1,10 @@
+=== #1 ===
+Dãy hài hòa con dài nhất là  6
+=== #2 ===
+Dãy hài hòa con dài nhất là  14
+=== #3 ===
+Dãy hài hòa con dài nhất là  100
+=== #4 ===
+Dãy hài hòa con dài nhất là  400
+=== #5 ===
+Dãy hài hòa con dài nhất là  2152
