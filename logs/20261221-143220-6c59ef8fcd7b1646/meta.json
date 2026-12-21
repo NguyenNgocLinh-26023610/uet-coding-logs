@@ -1,0 +1,110 @@
+[
+  {
+    "run": 1,
+    "start": "2026-12-21T14:32:20.034",
+    "duration_s": 0.368,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 1,
+    "error": null
+  },
+  {
+    "run": 2,
+    "start": "2026-12-21T14:32:20.437",
+    "duration_s": 0.285,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 1,
+    "error": null
+  },
+  {
+    "run": 3,
+    "start": "2026-12-21T14:32:20.767",
+    "duration_s": 0.279,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 1,
+    "error": null
+  },
+  {
+    "run": 4,
+    "start": "2026-12-21T14:32:21.089",
+    "duration_s": 0.233,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 1,
+    "error": null
+  },
+  {
+    "run": 5,
+    "start": "2026-12-21T14:32:21.421",
+    "duration_s": 0.095,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "run": 6,
+    "start": "2026-12-21T14:32:21.639",
+    "duration_s": 0.106,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "run": 7,
+    "start": "2026-12-21T14:32:21.772",
+    "duration_s": 0.159,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 1,
+    "error": null
+  },
+  {
+    "run": 8,
+    "start": "2026-12-21T14:32:22.028",
+    "duration_s": 0.075,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "run": 9,
+    "start": "2026-12-21T14:32:22.132",
+    "duration_s": 0.144,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 1,
+    "error": null
+  },
+  {
+    "run": 10,
+    "start": "2026-12-21T14:32:22.304",
+    "duration_s": 0.138,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 1,
+    "error": null
+  },
+  {
+    "run": 11,
+    "start": "2026-12-21T14:32:22.468",
+    "duration_s": 0.358,
+    "timeout_s": 5,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "run": 12,
+    "start": "2026-12-21T14:32:22.920",
+    "duration_s": 5.028,
+    "timeout_s": 5,
+    "timed_out": true,
+    "exit_code": null,
+    "error": null
+  }
+]

@@ -1,0 +1,68 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-kkwqm2l1\main.py", line 13, in <module>
+    mint(i)
+    ^^^^
+NameError: name 'mint' is not defined. Did you mean: 'min'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-sqlaq20r\main.py", line 13, in <module>
+    mint(i)
+    ^^^^
+NameError: name 'mint' is not defined. Did you mean: 'min'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-f63fy1w3\main.py", line 13, in <module>
+    mint(i)
+    ^^^^
+NameError: name 'mint' is not defined. Did you mean: 'min'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-fg3hr785\main.py", line 13, in <module>
+    mint(i)
+    ^^^^
+NameError: name 'mint' is not defined. Did you mean: 'min'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-t8mxmtjt\main.py", line 13, in <module>
+    mint(i)
+    ^^^^
+NameError: name 'mint' is not defined. Did you mean: 'min'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-447g2r3j\main.py", line 13, in <module>
+    mint(i)
+    ^^^^
+NameError: name 'mint' is not defined. Did you mean: 'min'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-0tpbdccl\main.py", line 13, in <module>
+    mint(i)
+    ^^^^
+NameError: name 'mint' is not defined. Did you mean: 'min'?
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-kqy3wp4_\main.py", line 13, in <module>
+    mint(i)
+    ^^^^
+NameError: name 'mint' is not defined. Did you mean: 'min'?
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-o7_o1_8s\main.py", line 13, in <module>
+    mint(i)
+    ^^^^
+NameError: name 'mint' is not defined. Did you mean: 'min'?
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-4f2wqkl9\main.py", line 13, in <module>
+    mint(i)
+    ^^^^
+NameError: name 'mint' is not defined. Did you mean: 'min'?
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-fcy3yjug\main.py", line 13, in <module>
+    mint(i)
+    ^^^^
+NameError: name 'mint' is not defined. Did you mean: 'min'?
+=== #12 ===
+Process killed due to timeout

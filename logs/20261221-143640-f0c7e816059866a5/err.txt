@@ -1,0 +1,60 @@
+=== #1 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-hxnpvwt4\main.py", line 15
+    print(a[-1]
+         ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-2enzta4y\main.py", line 15
+    print(a[-1]
+         ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-jhmod4ir\main.py", line 15
+    print(a[-1]
+         ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-jw5vz4li\main.py", line 15
+    print(a[-1]
+         ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-9a3scg4g\main.py", line 15
+    print(a[-1]
+         ^
+SyntaxError: '(' was never closed
+=== #6 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-k7mnw5x0\main.py", line 15
+    print(a[-1]
+         ^
+SyntaxError: '(' was never closed
+=== #7 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-43d8yb7k\main.py", line 15
+    print(a[-1]
+         ^
+SyntaxError: '(' was never closed
+=== #8 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-wo1i9o7y\main.py", line 15
+    print(a[-1]
+         ^
+SyntaxError: '(' was never closed
+=== #9 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-9nwjz4dc\main.py", line 15
+    print(a[-1]
+         ^
+SyntaxError: '(' was never closed
+=== #10 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-837opcpr\main.py", line 15
+    print(a[-1]
+         ^
+SyntaxError: '(' was never closed
+=== #11 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-pkz5yse_\main.py", line 15
+    print(a[-1]
+         ^
+SyntaxError: '(' was never closed
+=== #12 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-2j8v7um8\main.py", line 15
+    print(a[-1]
+         ^
+SyntaxError: '(' was never closed

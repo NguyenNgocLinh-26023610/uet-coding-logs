@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-ruwmts0m\main.py", line 13, in <module>
+    a.remove(j)
+             ^
+NameError: name 'j' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-285xusxh\main.py", line 13, in <module>
+    a.remove(j)
+             ^
+NameError: name 'j' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-60xoo8nz\main.py", line 13, in <module>
+    a.remove(j)
+             ^
+NameError: name 'j' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-8tl1lai3\main.py", line 13, in <module>
+    a.remove(j)
+             ^
+NameError: name 'j' is not defined
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-5lnwo9tb\main.py", line 13, in <module>
+    a.remove(j)
+             ^
+NameError: name 'j' is not defined
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-h3lg_tf3\main.py", line 13, in <module>
+    a.remove(j)
+             ^
+NameError: name 'j' is not defined
+=== #19 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-yalg074a\main.py", line 13, in <module>
+    a.remove(j)
+             ^
+NameError: name 'j' is not defined
+=== #20 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-cf3eys_k\main.py", line 13, in <module>
+    a.remove(j)
+             ^
+NameError: name 'j' is not defined
+=== #25 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-36sskfng\main.py", line 13, in <module>
+    a.remove(j)
+             ^
+NameError: name 'j' is not defined
+=== #26 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-beutd4vl\main.py", line 13, in <module>
+    a.remove(j)
+             ^
+NameError: name 'j' is not defined

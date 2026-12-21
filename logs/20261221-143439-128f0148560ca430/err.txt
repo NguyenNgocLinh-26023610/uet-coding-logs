@@ -1,0 +1,44 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-5xlbkiy3\main.py", line 13, in <module>
+    print(max(a))
+          ~~~^^^
+ValueError: max() iterable argument is empty
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-d_w1fhg3\main.py", line 13, in <module>
+    print(max(a))
+          ~~~^^^
+ValueError: max() iterable argument is empty
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-xk28w948\main.py", line 13, in <module>
+    print(max(a))
+          ~~~^^^
+ValueError: max() iterable argument is empty
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-2698x7cr\main.py", line 13, in <module>
+    print(max(a))
+          ~~~^^^
+ValueError: max() iterable argument is empty
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-9g22d7k0\main.py", line 13, in <module>
+    print(max(a))
+          ~~~^^^
+ValueError: max() iterable argument is empty
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-dm784kik\main.py", line 13, in <module>
+    print(max(a))
+          ~~~^^^
+ValueError: max() iterable argument is empty
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-fhgffhvy\main.py", line 13, in <module>
+    print(max(a))
+          ~~~^^^
+ValueError: max() iterable argument is empty
+=== #12 ===
+Process killed due to timeout

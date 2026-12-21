@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-n466g2vy\main.py", line 13, in <module>
+    snt.append(j)
+               ^
+NameError: name 'j' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-8zuf8v2e\main.py", line 13, in <module>
+    snt.append(j)
+               ^
+NameError: name 'j' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-jb_8d1wj\main.py", line 14, in <module>
+    c = a - snt - snt
+        ~~^~~~~
+TypeError: unsupported operand type(s) for -: 'list' and 'list'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-lf_tbeon\main.py", line 14, in <module>
+    c = a - snt - snt
+        ~~^~~~~
+TypeError: unsupported operand type(s) for -: 'list' and 'list'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-2qarmocm\main.py", line 14, in <module>
+    c = a - snt - snt
+        ~~^~~~~
+TypeError: unsupported operand type(s) for -: 'list' and 'list'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-dvctljzs\main.py", line 14, in <module>
+    c = a - snt - snt
+        ~~^~~~~
+TypeError: unsupported operand type(s) for -: 'list' and 'list'

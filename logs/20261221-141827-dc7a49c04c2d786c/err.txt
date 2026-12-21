@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-nxs6rmg7\main.py", line 2
+    if ord(chu_in)
+                  ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-hkfm134u\main.py", line 2
+    if ord(chu_in)
+                  ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-41fjuvqb\main.py", line 2
+    if ord(chu_in)
+                  ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-p09f6w_g\main.py", line 2
+    if ord(chu_in)
+                  ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-bfcvsvdo\main.py", line 2
+    if ord(chu_in)
+                  ^
+SyntaxError: expected ':'

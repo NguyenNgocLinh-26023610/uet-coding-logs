@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-3nk1f8dh\main.py", line 13, in <module>
+    snt.append(j)
+               ^
+NameError: name 'j' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-ftjfb55m\main.py", line 13, in <module>
+    snt.append(j)
+               ^
+NameError: name 'j' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-bfohi03c\main.py", line 9, in <module>
+    for k in range(2, a):
+             ~~~~~^^^^^^
+TypeError: 'list' object cannot be interpreted as an integer
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-ujfujcix\main.py", line 9, in <module>
+    for k in range(2, a):
+             ~~~~~^^^^^^
+TypeError: 'list' object cannot be interpreted as an integer
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-hmbtgl51\main.py", line 9, in <module>
+    for k in range(2, a):
+             ~~~~~^^^^^^
+TypeError: 'list' object cannot be interpreted as an integer
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\py-run-7khsm6oh\main.py", line 9, in <module>
+    for k in range(2, a):
+             ~~~~~^^^^^^
+TypeError: 'list' object cannot be interpreted as an integer

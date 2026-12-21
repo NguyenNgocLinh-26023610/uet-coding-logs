@@ -1,0 +1,60 @@
+=== #1 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-8f3q9lpf\main.py", line 3
+    for i in range()
+                    ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-dwd6fvf8\main.py", line 3
+    for i in range()
+                    ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-efss6kyl\main.py", line 3
+    for i in range()
+                    ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-js_oocg6\main.py", line 3
+    for i in range()
+                    ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-vz8uw25s\main.py", line 3
+    for i in range()
+                    ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-z2s_hn8u\main.py", line 3
+    for i in range()
+                    ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-dfsd2abj\main.py", line 3
+    for i in range()
+                    ^
+SyntaxError: expected ':'
+=== #8 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-isrxzunq\main.py", line 3
+    for i in range()
+                    ^
+SyntaxError: expected ':'
+=== #9 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-42uca0pw\main.py", line 3
+    for i in range()
+                    ^
+SyntaxError: expected ':'
+=== #10 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-e3o_13p_\main.py", line 3
+    for i in range()
+                    ^
+SyntaxError: expected ':'
+=== #11 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-db_jq22f\main.py", line 3
+    for i in range()
+                    ^
+SyntaxError: expected ':'
+=== #12 ===
+  File "C:\Users\user\AppData\Local\Temp\py-run-6nlsltfn\main.py", line 3
+    for i in range()
+                    ^
+SyntaxError: expected ':'
